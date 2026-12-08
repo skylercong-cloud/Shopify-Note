@@ -1,6 +1,6 @@
 # 开发知识笔记
 
-首页提供五个知识区。Shopify 笔记面向 Shopify 前端开发人员。SEO 学习收录网站性能、Dawn 源码与结构化数据课程。ADA 无障碍提供 6 课企业培训。ADA 无障碍完整版收录《讲解 ADA 无障碍》对话中的导读和 25 篇编号课程。Shopify 对话课程收录《介绍 Grill Me》中的 Shopify 讲解和追问。
+首页提供六个知识区。Shopify 笔记面向 Shopify 前端开发人员。SEO 学习收录网站性能、Dawn 源码与结构化数据课程。ADA 无障碍提供 6 课企业培训。ADA 无障碍完整版收录《讲解 ADA 无障碍》对话中的导读和 25 篇编号课程。Shopify 对话课程收录《介绍 Grill Me》中的 Shopify 讲解和追问。《系统讲解前端开发》收录 ChatGPT Work 学习对话中归档的课件。
 
 ## 本地预览
 
@@ -26,6 +26,7 @@ node scripts/serve.cjs
 - `site/ada/content/`：ADA 无障碍企业培训课程、3 份附录及演示资源。
 - `site/ada-full/`：ADA 无障碍完整版的目录、原文、富文本阅读页和配图。沿用原课次，第 19 课在原对话中跳过，第 16 课收录原答与续篇。
 - `site/shopify-dialogue/`：Shopify 对话课程的目录、课文、对应原文和示意配图。沿用原课次，第 24、26 课在原对话中跳过。
+- `site/frontend/`：《系统讲解前端开发》课程，支持 Markdown、LaTeX、课内附件和独立互动演示。归档流程见 [前端课程说明](frontend/README.md)。
 - `site/reader/`：知识区共用的阅读界面、目录、主题和站内全文搜索。
 - `course-additions/`：本次新增课程的迁移输入。
 - `archive/tutorial-2026-09.md`：原稿备份，用于核对，不作为新的主线课程。

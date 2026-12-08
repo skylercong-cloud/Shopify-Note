@@ -31,6 +31,13 @@
       usage: '可以按目录从头学习，也可以回看某一课中的追问。点击“标记已学完”会把进度保存在当前浏览器。每页底部提供该页的对话原文。',
       trackProgress: true,
     },
+    frontend: {
+      label: '系统讲解前端开发',
+      title: '系统讲解前端开发',
+      description: '面向有开发经验的学习者，系统学习 JavaScript、浏览器、工程化、框架和性能。',
+      usage: '课文会保留讲解和与本课相关的问答。可以通过侧边栏按顺序学习，并在当前浏览器记录进度。',
+      trackProgress: true,
+    },
   };
   const area = areas[currentArea];
   const progressKey = area.trackProgress ? currentArea + '-completed' : null;
@@ -234,6 +241,10 @@
 
   function showOverview() {
     article.replaceChildren(node('h1', area.title), node('p', area.description, 'lead'));
+    if (!course.lessons.length) {
+      article.append(node('p', '第一课归档后将在这里显示。', 'course-note'));
+      return;
+    }
     if (progressKey) {
       const note = node('div', undefined, 'course-note');
       note.append(node('strong', '如何使用'), node('p', area.usage || '每课先读目标，再理解原理和示例，最后完成练习。点击“标记已学完”记录进度，记录仅保存在当前浏览器。高级章节中的概念示例不等于已经运行验证的完整工程。'));
@@ -392,8 +403,13 @@
           article.innerHTML = CourseRenderer.render(text);
         } else if (currentArea === 'shopify-dialogue') {
           article.innerHTML = text;
+        } else if (currentArea === 'frontend') {
+          FrontendLesson.render(article, text, lesson);
         } else {
           article.innerHTML = marked.parse(text);
+        }
+        if (currentArea === 'frontend' && lesson.demo) {
+          FrontendLesson.addDemo(article, lesson);
         }
         document.title = lesson.title + ' · ' + area.label;
         localToc();

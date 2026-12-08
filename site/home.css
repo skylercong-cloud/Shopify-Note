@@ -90,8 +90,12 @@ body {
   --cover: #32452a;
   --cover-hover: #405737;
   --edge: #c4cf9c;
-  grid-column: 1 / -1;
-  min-height: 0;
+}
+
+.shelf-frontend {
+  --cover: #253e4a;
+  --cover-hover: #305263;
+  --edge: #99cad0;
 }
 
 .shelf:hover { background-color: var(--cover-hover); }

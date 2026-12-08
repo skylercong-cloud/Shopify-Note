@@ -1,0 +1,17 @@
+.article .lesson-demo {
+  margin-top: 32px;
+}
+
+.lesson-demo iframe {
+  display: block;
+  width: 100%;
+  height: clamp(390px, 58vh, 680px);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #fff;
+}
+
+.article .katex-display {
+  overflow-x: auto;
+  padding-block: 6px;
+}
