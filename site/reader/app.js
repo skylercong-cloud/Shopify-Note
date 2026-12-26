@@ -34,8 +34,8 @@
     frontend: {
       label: '系统讲解前端开发',
       title: '系统讲解前端开发',
-      description: '面向有开发经验的学习者，系统学习 JavaScript、浏览器、工程化、框架和性能。',
-      usage: '课文会保留讲解和与本课相关的问答。可以通过侧边栏按顺序学习，并在当前浏览器记录进度。',
+      description: '从零基础学习 HTML 和 CSS，经由 JavaScript、浏览器与网络，逐步学到框架、工程化、网站质量、安全与前端架构。',
+      usage: '先看学习路线，再从 HTML 第 01 课开始。可以按需跟做课内演示，点击“标记已学完”记录阅读进度。',
       trackProgress: true,
     },
   };

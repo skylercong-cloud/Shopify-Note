@@ -1,4 +1,1483 @@
 {
-  "groups": [],
-  "lessons": []
+  "groups": [
+    {
+      "id": "guide",
+      "title": "课程指南",
+      "description": "查看 11 条学习线路、完整课时大纲和贯穿课程的商品页项目。"
+    },
+    {
+      "id": "html",
+      "title": "线路 1 · HTML 基础与页面结构"
+    },
+    {
+      "id": "css",
+      "title": "线路 2 · CSS 基础与现代布局"
+    },
+    {
+      "id": "js",
+      "title": "线路 3 · JavaScript 核心原理与进阶"
+    },
+    {
+      "id": "browser",
+      "title": "线路 4 · 浏览器底层原理"
+    },
+    {
+      "id": "html-css-deep",
+      "title": "线路 5 · HTML 与 CSS 深入"
+    },
+    {
+      "id": "network",
+      "title": "线路 6 · 计算机网络与前端通信"
+    },
+    {
+      "id": "framework",
+      "title": "线路 7 · 前端框架与底层原理"
+    },
+    {
+      "id": "engineering",
+      "title": "线路 8 · 前端工程化"
+    },
+    {
+      "id": "performance",
+      "title": "线路 9 · 前端性能与网站质量"
+    },
+    {
+      "id": "security",
+      "title": "线路 10 · Web 安全"
+    },
+    {
+      "id": "architecture",
+      "title": "线路 11 · 前端架构与大型项目设计"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "roadmap",
+      "title": "前端开发学习路线",
+      "level": "guide",
+      "order": 1,
+      "kind": "reference",
+      "file": "content/lessons/roadmap.md"
+    },
+    {
+      "id": "html-01",
+      "title": "HTML 01 · 网页的本质：HTML 源码、标签结构与 DOM 初探",
+      "level": "html",
+      "order": 101,
+      "kind": "lesson",
+      "file": "content/lessons/html-01-fb39015adb6edab239f2.md",
+      "assetsBase": "content/lesson-assets/html-01/fb39015adb6edab239f2/",
+      "demo": "content/lesson-assets/html-01/fb39015adb6edab239f2/demo/document.json"
+    },
+    {
+      "id": "html-02",
+      "title": "HTML 02 · 文本结构与语义：标题、段落、列表与行内语义",
+      "level": "html",
+      "order": 102,
+      "kind": "lesson",
+      "file": "content/lessons/html-02-5524ca4c5244eac952d1.md",
+      "assetsBase": "content/lesson-assets/html-02/5524ca4c5244eac952d1/",
+      "demo": "content/lesson-assets/html-02/5524ca4c5244eac952d1/demo/document.json"
+    },
+    {
+      "id": "html-03",
+      "title": "HTML 03 · 超链接、URL 解剖与路径系统彻底搞懂",
+      "level": "html",
+      "order": 103,
+      "kind": "lesson",
+      "file": "content/lessons/html-03-d2e7509f2388e2edf702.md",
+      "assetsBase": "content/lesson-assets/html-03/d2e7509f2388e2edf702/",
+      "demo": "content/lesson-assets/html-03/d2e7509f2388e2edf702/demo/document.json"
+    },
+    {
+      "id": "html-04",
+      "title": "HTML 04 · 图片、替代文本、格式选择与响应式图片入门",
+      "level": "html",
+      "order": 104,
+      "kind": "lesson",
+      "file": "content/lessons/html-04-3d2b0d9ccb5fa502e43e.md",
+      "assetsBase": "content/lesson-assets/html-04/3d2b0d9ccb5fa502e43e/",
+      "demo": "content/lesson-assets/html-04/3d2b0d9ccb5fa502e43e/demo/document.json"
+    },
+    {
+      "id": "html-05",
+      "title": "HTML 05 · 页面语义化地标与整体结构蓝图",
+      "level": "html",
+      "order": 105,
+      "kind": "lesson",
+      "file": "content/lessons/html-05-d2e09939e58624a7e857.md",
+      "assetsBase": "content/lesson-assets/html-05/d2e09939e58624a7e857/",
+      "demo": "content/lesson-assets/html-05/d2e09939e58624a7e857/demo/document.json"
+    },
+    {
+      "id": "html-06",
+      "title": "HTML 06 · 表格与二维数据关系",
+      "level": "html",
+      "order": 106,
+      "kind": "lesson",
+      "file": "content/lessons/html-06-1237825cd4e6c716bfb9.md",
+      "assetsBase": "content/lesson-assets/html-06/1237825cd4e6c716bfb9/",
+      "demo": "content/lesson-assets/html-06/1237825cd4e6c716bfb9/demo/document.json"
+    },
+    {
+      "id": "html-07",
+      "title": "HTML 07 · 表单（上）：核心输入控件、label 绑定与分组",
+      "level": "html",
+      "order": 107,
+      "kind": "lesson",
+      "file": "content/lessons/html-07-7cbf7f99d98755b2907f.md",
+      "assetsBase": "content/lesson-assets/html-07/7cbf7f99d98755b2907f/",
+      "demo": "content/lesson-assets/html-07/7cbf7f99d98755b2907f/demo/document.json"
+    },
+    {
+      "id": "html-08",
+      "title": "HTML 08 · 表单（下）：数据提交机制与原生约束校验",
+      "level": "html",
+      "order": 108,
+      "kind": "lesson",
+      "file": "content/lessons/html-08-371482d4653ef050bce2.md",
+      "assetsBase": "content/lesson-assets/html-08/371482d4653ef050bce2/",
+      "demo": "content/lesson-assets/html-08/371482d4653ef050bce2/demo/document.json"
+    },
+    {
+      "id": "html-09",
+      "title": "HTML 09 · 音视频、字幕与 iframe 嵌入机制",
+      "level": "html",
+      "order": 109,
+      "kind": "lesson",
+      "file": "content/lessons/html-09-f437281920ba30ee959a.md",
+      "assetsBase": "content/lesson-assets/html-09/f437281920ba30ee959a/",
+      "demo": "content/lesson-assets/html-09/f437281920ba30ee959a/demo/document.json"
+    },
+    {
+      "id": "html-10",
+      "title": "HTML 10 · 原生交互组件、焦点顺序与键盘可用性",
+      "level": "html",
+      "order": 110,
+      "kind": "lesson",
+      "file": "content/lessons/html-10-df98e5c67cdd6465c2f9.md",
+      "assetsBase": "content/lesson-assets/html-10/df98e5c67cdd6465c2f9/",
+      "demo": "content/lesson-assets/html-10/df98e5c67cdd6465c2f9/demo/document.json"
+    },
+    {
+      "id": "html-11",
+      "title": "HTML 11 · 文档头部 <head>、编码、视口与元数据基础",
+      "level": "html",
+      "order": 111,
+      "kind": "lesson",
+      "file": "content/lessons/html-11-b88f6c6ccb25b309bb55.md",
+      "assetsBase": "content/lesson-assets/html-11/b88f6c6ccb25b309bb55/",
+      "demo": "content/lesson-assets/html-11/b88f6c6ccb25b309bb55/demo/document.json"
+    },
+    {
+      "id": "html-12",
+      "title": "HTML 12 · 阶段实战：从零搭出高标准语义化商品详情页",
+      "level": "html",
+      "order": 112,
+      "kind": "lesson",
+      "file": "content/lessons/html-12-28c0ca6082b94cbc972b.md",
+      "assetsBase": "content/lesson-assets/html-12/28c0ca6082b94cbc972b/",
+      "demo": "content/lesson-assets/html-12/28c0ca6082b94cbc972b/demo/document.json"
+    },
+    {
+      "id": "css-01",
+      "title": "CSS 01 · CSS 的工作方式：引入样式、规则语法与 DevTools 排错",
+      "level": "css",
+      "order": 201,
+      "kind": "lesson",
+      "file": "content/lessons/css-01-b12ed3318f282431cdb2.md",
+      "assetsBase": "content/lesson-assets/css-01/b12ed3318f282431cdb2/",
+      "demo": "content/lesson-assets/css-01/b12ed3318f282431cdb2/demo/document.json"
+    },
+    {
+      "id": "css-02",
+      "title": "CSS 02 · 精准选中元素：选择器、组合器、伪类与伪元素",
+      "level": "css",
+      "order": 202,
+      "kind": "lesson",
+      "file": "content/lessons/css-02-f35a6e0a8d5e88ad0149.md",
+      "assetsBase": "content/lesson-assets/css-02/f35a6e0a8d5e88ad0149/",
+      "demo": "content/lesson-assets/css-02/f35a6e0a8d5e88ad0149/demo/document.json"
+    },
+    {
+      "id": "css-03",
+      "title": "CSS 03 · 为什么我的样式没生效？层叠、继承与优先级直觉",
+      "level": "css",
+      "order": 203,
+      "kind": "lesson",
+      "file": "content/lessons/css-03-d6e7ba1bb335b6720a2a.md",
+      "assetsBase": "content/lesson-assets/css-03/d6e7ba1bb335b6720a2a/",
+      "demo": "content/lesson-assets/css-03/d6e7ba1bb335b6720a2a/demo/document.json"
+    },
+    {
+      "id": "css-04",
+      "title": "CSS 04 · 一切皆盒子：盒模型、尺寸计算与常用单位",
+      "level": "css",
+      "order": 204,
+      "kind": "lesson",
+      "file": "content/lessons/css-04-e34403f8bc57e3d819ee.md",
+      "assetsBase": "content/lesson-assets/css-04/e34403f8bc57e3d819ee/",
+      "demo": "content/lesson-assets/css-04/e34403f8bc57e3d819ee/demo/document.json"
+    },
+    {
+      "id": "css-05",
+      "title": "CSS 05 · 网页的默认排版秩序：正常流、display 与溢出治理",
+      "level": "css",
+      "order": 205,
+      "kind": "lesson",
+      "file": "content/lessons/css-05-97fb490ff8b8e7add64d.md",
+      "assetsBase": "content/lesson-assets/css-05/97fb490ff8b8e7add64d/",
+      "demo": "content/lesson-assets/css-05/97fb490ff8b8e7add64d/demo/document.json"
+    },
+    {
+      "id": "css-06",
+      "title": "CSS 06 · 视觉层次基础：排版、颜色、背景、边框与阴影",
+      "level": "css",
+      "order": 206,
+      "kind": "lesson",
+      "file": "content/lessons/css-06-4e54104ee8488b106846.md",
+      "assetsBase": "content/lesson-assets/css-06/4e54104ee8488b106846/",
+      "demo": "content/lesson-assets/css-06/4e54104ee8488b106846/demo/document.json"
+    },
+    {
+      "id": "css-07",
+      "title": "CSS 07 · 现代一维布局：Flexbox 弹性盒子完全上手",
+      "level": "css",
+      "order": 207,
+      "kind": "lesson",
+      "file": "content/lessons/css-07-7c79713c4a3fa2c4fe76.md",
+      "assetsBase": "content/lesson-assets/css-07/7c79713c4a3fa2c4fe76/",
+      "demo": "content/lesson-assets/css-07/7c79713c4a3fa2c4fe76/demo/document.json"
+    },
+    {
+      "id": "css-08",
+      "title": "CSS 08 · 现代二维布局：CSS Grid 网格布局完全上手",
+      "level": "css",
+      "order": 208,
+      "kind": "lesson",
+      "file": "content/lessons/css-08-e8d866d684d17ca9d5cf.md",
+      "assetsBase": "content/lesson-assets/css-08/e8d866d684d17ca9d5cf/",
+      "demo": "content/lesson-assets/css-08/e8d866d684d17ca9d5cf/demo/document.json"
+    },
+    {
+      "id": "css-09",
+      "title": "CSS 09 · 打破文档流：position 定位、粘性吸顶与 z-index 入门",
+      "level": "css",
+      "order": 209,
+      "kind": "lesson",
+      "file": "content/lessons/css-09-d9edeeaf9b087b9236f3.md",
+      "assetsBase": "content/lesson-assets/css-09/d9edeeaf9b087b9236f3/",
+      "demo": "content/lesson-assets/css-09/d9edeeaf9b087b9236f3/demo/document.json"
+    },
+    {
+      "id": "css-10",
+      "title": "CSS 10 · 适配所有屏幕：响应式布局、媒体查询与移动优先",
+      "level": "css",
+      "order": 210,
+      "kind": "lesson",
+      "file": "content/lessons/css-10-153c9bb80900ef33d4c6.md",
+      "assetsBase": "content/lesson-assets/css-10/153c9bb80900ef33d4c6/",
+      "demo": "content/lesson-assets/css-10/153c9bb80900ef33d4c6/demo/document.json"
+    },
+    {
+      "id": "css-11",
+      "title": "CSS 11 · 复用与生命力：CSS 自定义属性、交互状态与过渡动画",
+      "level": "css",
+      "order": 211,
+      "kind": "lesson",
+      "file": "content/lessons/css-11-3e62cdaf308a9dcbc4d1.md",
+      "assetsBase": "content/lesson-assets/css-11/3e62cdaf308a9dcbc4d1/",
+      "demo": "content/lesson-assets/css-11/3e62cdaf308a9dcbc4d1/demo/document.json"
+    },
+    {
+      "id": "css-12",
+      "title": "CSS 12 · 阶段实战：把商品详情页改造成现代响应式页面",
+      "level": "css",
+      "order": 212,
+      "kind": "lesson",
+      "file": "content/lessons/css-12-c1ac023d991b29eede27.md",
+      "assetsBase": "content/lesson-assets/css-12/c1ac023d991b29eede27/",
+      "demo": "content/lesson-assets/css-12/c1ac023d991b29eede27/demo/document.json"
+    },
+    {
+      "id": "js-01",
+      "title": "JS 01 · JavaScript 引擎与代码执行过程",
+      "level": "js",
+      "order": 301,
+      "kind": "lesson",
+      "file": "content/lessons/js-01-2b6887a007810bb6fd51.md",
+      "assetsBase": "content/lesson-assets/js-01/2b6887a007810bb6fd51/",
+      "demo": "content/lesson-assets/js-01/2b6887a007810bb6fd51/demo/document.json"
+    },
+    {
+      "id": "js-02",
+      "title": "JS 02 · 执行上下文、作用域与作用域链",
+      "level": "js",
+      "order": 302,
+      "kind": "lesson",
+      "file": "content/lessons/js-02-fa4217b97761a7d2caee.md",
+      "assetsBase": "content/lesson-assets/js-02/fa4217b97761a7d2caee/",
+      "demo": "content/lesson-assets/js-02/fa4217b97761a7d2caee/demo/document.json"
+    },
+    {
+      "id": "js-03",
+      "title": "JS 03 · 变量提升、闭包与词法环境",
+      "level": "js",
+      "order": 303,
+      "kind": "lesson",
+      "file": "content/lessons/js-03-3654c3372311aa264381.md",
+      "assetsBase": "content/lesson-assets/js-03/3654c3372311aa264381/",
+      "demo": "content/lesson-assets/js-03/3654c3372311aa264381/demo/document.json"
+    },
+    {
+      "id": "js-04",
+      "title": "JS 04 · this 绑定机制",
+      "level": "js",
+      "order": 304,
+      "kind": "lesson",
+      "file": "content/lessons/js-04-055aebe805aa1238cdf5.md",
+      "assetsBase": "content/lesson-assets/js-04/055aebe805aa1238cdf5/",
+      "demo": "content/lesson-assets/js-04/055aebe805aa1238cdf5/demo/document.json"
+    },
+    {
+      "id": "js-05",
+      "title": "JS 05 · 原型、原型链与继承",
+      "level": "js",
+      "order": 305,
+      "kind": "lesson",
+      "file": "content/lessons/js-05-c8472c17b3c880fc44b1.md",
+      "assetsBase": "content/lesson-assets/js-05/c8472c17b3c880fc44b1/",
+      "demo": "content/lesson-assets/js-05/c8472c17b3c880fc44b1/demo/document.json"
+    },
+    {
+      "id": "js-06",
+      "title": "JS 06 · 变量存储、内存管理与垃圾回收",
+      "level": "js",
+      "order": 306,
+      "kind": "lesson",
+      "file": "content/lessons/js-06-202fe893381a598653f1.md",
+      "assetsBase": "content/lesson-assets/js-06/202fe893381a598653f1/",
+      "demo": "content/lesson-assets/js-06/202fe893381a598653f1/demo/document.json"
+    },
+    {
+      "id": "js-07",
+      "title": "JS 07 · Event Loop、宏任务与微任务",
+      "level": "js",
+      "order": 307,
+      "kind": "lesson",
+      "file": "content/lessons/js-07-87cf6f74d40d6f20f733.md",
+      "assetsBase": "content/lesson-assets/js-07/87cf6f74d40d6f20f733/",
+      "demo": "content/lesson-assets/js-07/87cf6f74d40d6f20f733/demo/document.json"
+    },
+    {
+      "id": "js-08",
+      "title": "JS 08 · Promise 与 async/await 原理",
+      "level": "js",
+      "order": 308,
+      "kind": "lesson",
+      "file": "content/lessons/js-08-d107dc575500236820b9.md",
+      "assetsBase": "content/lesson-assets/js-08/d107dc575500236820b9/",
+      "demo": "content/lesson-assets/js-08/d107dc575500236820b9/demo/document.json"
+    },
+    {
+      "id": "js-09",
+      "title": "JS 09 · 对象、Proxy 与 Reflect",
+      "level": "js",
+      "order": 309,
+      "kind": "lesson",
+      "file": "content/lessons/js-09-11933ba6368266ccaa64.md",
+      "assetsBase": "content/lesson-assets/js-09/11933ba6368266ccaa64/",
+      "demo": "content/lesson-assets/js-09/11933ba6368266ccaa64/demo/document.json"
+    },
+    {
+      "id": "js-10",
+      "title": "JS 10 · Iterator、Generator 与异步迭代",
+      "level": "js",
+      "order": 310,
+      "kind": "lesson",
+      "file": "content/lessons/js-10-b2511d49d994e84437dd.md",
+      "assetsBase": "content/lesson-assets/js-10/b2511d49d994e84437dd/",
+      "demo": "content/lesson-assets/js-10/b2511d49d994e84437dd/demo/document.json"
+    },
+    {
+      "id": "js-11",
+      "title": "JS 11 · JavaScript 模块化机制",
+      "level": "js",
+      "order": 311,
+      "kind": "lesson",
+      "file": "content/lessons/js-11-eab22397981bb3b51c99.md",
+      "assetsBase": "content/lesson-assets/js-11/eab22397981bb3b51c99/",
+      "demo": "content/lesson-assets/js-11/eab22397981bb3b51c99/demo/document.json"
+    },
+    {
+      "id": "js-12",
+      "title": "JS 12 · 函数式编程与常用设计模式",
+      "level": "js",
+      "order": 312,
+      "kind": "lesson",
+      "file": "content/lessons/js-12-8d3451a5f2c5d0dec5bd.md",
+      "assetsBase": "content/lesson-assets/js-12/8d3451a5f2c5d0dec5bd/",
+      "demo": "content/lesson-assets/js-12/8d3451a5f2c5d0dec5bd/demo/document.json"
+    },
+    {
+      "id": "browser-01",
+      "title": "Browser 01 · 浏览器多进程与多线程架构",
+      "level": "browser",
+      "order": 401,
+      "kind": "lesson",
+      "file": "content/lessons/browser-01-63582775bb12adcdf740.md",
+      "assetsBase": "content/lesson-assets/browser-01/63582775bb12adcdf740/",
+      "demo": "content/lesson-assets/browser-01/63582775bb12adcdf740/demo/document.json"
+    },
+    {
+      "id": "browser-02",
+      "title": "Browser 02 · 从输入 URL 到页面展示的完整过程",
+      "level": "browser",
+      "order": 402,
+      "kind": "lesson",
+      "file": "content/lessons/browser-02-4b5df6acd5ece5d47e62.md",
+      "assetsBase": "content/lesson-assets/browser-02/4b5df6acd5ece5d47e62/",
+      "demo": "content/lesson-assets/browser-02/4b5df6acd5ece5d47e62/demo/document.json"
+    },
+    {
+      "id": "browser-03",
+      "title": "Browser 03 · HTML 解析与 DOM 构建",
+      "level": "browser",
+      "order": 403,
+      "kind": "lesson",
+      "file": "content/lessons/browser-03-348c9f6716923e2df70a.md",
+      "assetsBase": "content/lesson-assets/browser-03/348c9f6716923e2df70a/",
+      "demo": "content/lesson-assets/browser-03/348c9f6716923e2df70a/demo/document.json"
+    },
+    {
+      "id": "browser-04",
+      "title": "Browser 04 · CSS 解析与样式计算",
+      "level": "browser",
+      "order": 404,
+      "kind": "lesson",
+      "file": "content/lessons/browser-04-fc8b84d8a71a9bec84f0.md",
+      "assetsBase": "content/lesson-assets/browser-04/fc8b84d8a71a9bec84f0/",
+      "demo": "content/lesson-assets/browser-04/fc8b84d8a71a9bec84f0/demo/document.json"
+    },
+    {
+      "id": "browser-05",
+      "title": "Browser 05 · Layout、Paint 与 Composite",
+      "level": "browser",
+      "order": 405,
+      "kind": "lesson",
+      "file": "content/lessons/browser-05-7589847f42ce828297b5.md",
+      "assetsBase": "content/lesson-assets/browser-05/7589847f42ce828297b5/",
+      "demo": "content/lesson-assets/browser-05/7589847f42ce828297b5/demo/document.json"
+    },
+    {
+      "id": "browser-06",
+      "title": "Browser 06 · 重排、重绘与合成层",
+      "level": "browser",
+      "order": 406,
+      "kind": "lesson",
+      "file": "content/lessons/browser-06-477571406c766dd49f3c.md",
+      "assetsBase": "content/lesson-assets/browser-06/477571406c766dd49f3c/",
+      "demo": "content/lesson-assets/browser-06/477571406c766dd49f3c/demo/document.json"
+    },
+    {
+      "id": "browser-07",
+      "title": "Browser 07 · 浏览器任务调度与渲染时机",
+      "level": "browser",
+      "order": 407,
+      "kind": "lesson",
+      "file": "content/lessons/browser-07-88d2218e2ba0375052b3.md",
+      "assetsBase": "content/lesson-assets/browser-07/88d2218e2ba0375052b3/",
+      "demo": "content/lesson-assets/browser-07/88d2218e2ba0375052b3/demo/document.json"
+    },
+    {
+      "id": "browser-08",
+      "title": "Browser 08 · script、async、defer 与资源加载",
+      "level": "browser",
+      "order": 408,
+      "kind": "lesson",
+      "file": "content/lessons/browser-08-f43767bfb55d174cf125.md",
+      "assetsBase": "content/lesson-assets/browser-08/f43767bfb55d174cf125/",
+      "demo": "content/lesson-assets/browser-08/f43767bfb55d174cf125/demo/document.json"
+    },
+    {
+      "id": "browser-09",
+      "title": "Browser 09 · 浏览器事件机制与事件委托",
+      "level": "browser",
+      "order": 409,
+      "kind": "lesson",
+      "file": "content/lessons/browser-09-1e67ee034a70fefb0587.md",
+      "assetsBase": "content/lesson-assets/browser-09/1e67ee034a70fefb0587/",
+      "demo": "content/lesson-assets/browser-09/1e67ee034a70fefb0587/demo/document.json"
+    },
+    {
+      "id": "browser-10",
+      "title": "Browser 10 · 浏览器存储机制",
+      "level": "browser",
+      "order": 410,
+      "kind": "lesson",
+      "file": "content/lessons/browser-10-4d5aef1293af996a4d3a.md",
+      "assetsBase": "content/lesson-assets/browser-10/4d5aef1293af996a4d3a/",
+      "demo": "content/lesson-assets/browser-10/4d5aef1293af996a4d3a/demo/document.json"
+    },
+    {
+      "id": "browser-11",
+      "title": "Browser 11 · Web Worker 与 Service Worker",
+      "level": "browser",
+      "order": 411,
+      "kind": "lesson",
+      "file": "content/lessons/browser-11-45e1d40a58b6f9fce226.md",
+      "assetsBase": "content/lesson-assets/browser-11/45e1d40a58b6f9fce226/",
+      "demo": "content/lesson-assets/browser-11/45e1d40a58b6f9fce226/demo/document.json"
+    },
+    {
+      "id": "browser-12",
+      "title": "Browser 12 · 浏览器内存泄漏与调试",
+      "level": "browser",
+      "order": 412,
+      "kind": "lesson",
+      "file": "content/lessons/browser-12-3dbcb2f0088832e4ae14.md",
+      "assetsBase": "content/lesson-assets/browser-12/3dbcb2f0088832e4ae14/",
+      "demo": "content/lesson-assets/browser-12/3dbcb2f0088832e4ae14/demo/document.json"
+    },
+    {
+      "id": "hc-01",
+      "title": "HC 01 · HTML 语义化与原生能力",
+      "level": "html-css-deep",
+      "order": 501,
+      "kind": "lesson",
+      "file": "content/lessons/hc-01-7f5694fbc56a90242914.md",
+      "assetsBase": "content/lesson-assets/hc-01/7f5694fbc56a90242914/",
+      "demo": "content/lesson-assets/hc-01/7f5694fbc56a90242914/demo/document.json"
+    },
+    {
+      "id": "hc-02",
+      "title": "HC 02 · CSS 层叠、继承与优先级深入",
+      "level": "html-css-deep",
+      "order": 502,
+      "kind": "lesson",
+      "file": "content/lessons/hc-02-385e1a3e835f73ba4413.md",
+      "assetsBase": "content/lesson-assets/hc-02/385e1a3e835f73ba4413/",
+      "demo": "content/lesson-assets/hc-02/385e1a3e835f73ba4413/demo/document.json"
+    },
+    {
+      "id": "hc-03",
+      "title": "HC 03 · BFC 与 CSS 格式化上下文",
+      "level": "html-css-deep",
+      "order": 503,
+      "kind": "lesson",
+      "file": "content/lessons/hc-03-8549560bb5ae3147731d.md",
+      "assetsBase": "content/lesson-assets/hc-03/8549560bb5ae3147731d/",
+      "demo": "content/lesson-assets/hc-03/8549560bb5ae3147731d/demo/document.json"
+    },
+    {
+      "id": "hc-04",
+      "title": "HC 04 · Flex 布局深入",
+      "level": "html-css-deep",
+      "order": 504,
+      "kind": "lesson",
+      "file": "content/lessons/hc-04-2d2ff4af2065e62b432d.md",
+      "assetsBase": "content/lesson-assets/hc-04/2d2ff4af2065e62b432d/",
+      "demo": "content/lesson-assets/hc-04/2d2ff4af2065e62b432d/demo/document.json"
+    },
+    {
+      "id": "hc-05",
+      "title": "HC 05 · Grid 布局深入",
+      "level": "html-css-deep",
+      "order": 505,
+      "kind": "lesson",
+      "file": "content/lessons/hc-05-0b910295554c6e52ac24.md",
+      "assetsBase": "content/lesson-assets/hc-05/0b910295554c6e52ac24/",
+      "demo": "content/lesson-assets/hc-05/0b910295554c6e52ac24/demo/document.json"
+    },
+    {
+      "id": "hc-06",
+      "title": "HC 06 · 包含块与元素尺寸计算",
+      "level": "html-css-deep",
+      "order": 506,
+      "kind": "lesson",
+      "file": "content/lessons/hc-06-64f32bb9f30b2e9f7864.md",
+      "assetsBase": "content/lesson-assets/hc-06/64f32bb9f30b2e9f7864/",
+      "demo": "content/lesson-assets/hc-06/64f32bb9f30b2e9f7864/demo/document.json"
+    },
+    {
+      "id": "hc-07",
+      "title": "HC 07 · 层叠上下文与 z-index",
+      "level": "html-css-deep",
+      "order": 507,
+      "kind": "lesson",
+      "file": "content/lessons/hc-07-c6f0ce989692606764f5.md",
+      "assetsBase": "content/lesson-assets/hc-07/c6f0ce989692606764f5/",
+      "demo": "content/lesson-assets/hc-07/c6f0ce989692606764f5/demo/document.json"
+    },
+    {
+      "id": "hc-08",
+      "title": "HC 08 · 响应式布局与容器查询",
+      "level": "html-css-deep",
+      "order": 508,
+      "kind": "lesson",
+      "file": "content/lessons/hc-08-46a7683d044416ba4ea3.md",
+      "assetsBase": "content/lesson-assets/hc-08/46a7683d044416ba4ea3/",
+      "demo": "content/lesson-assets/hc-08/46a7683d044416ba4ea3/demo/document.json"
+    },
+    {
+      "id": "hc-09",
+      "title": "HC 09 · CSS 自定义属性与主题系统",
+      "level": "html-css-deep",
+      "order": 509,
+      "kind": "lesson",
+      "file": "content/lessons/hc-09-787bab86d5d695b20047.md",
+      "assetsBase": "content/lesson-assets/hc-09/787bab86d5d695b20047/",
+      "demo": "content/lesson-assets/hc-09/787bab86d5d695b20047/demo/document.json"
+    },
+    {
+      "id": "hc-10",
+      "title": "HC 10 · CSS 动画与现代动画技术",
+      "level": "html-css-deep",
+      "order": 510,
+      "kind": "lesson",
+      "file": "content/lessons/hc-10-c26750b2dc0107062a39.md",
+      "assetsBase": "content/lesson-assets/hc-10/c26750b2dc0107062a39/",
+      "demo": "content/lesson-assets/hc-10/c26750b2dc0107062a39/demo/document.json"
+    },
+    {
+      "id": "hc-11",
+      "title": "HC 11 · CSS 架构与样式隔离",
+      "level": "html-css-deep",
+      "order": 511,
+      "kind": "lesson",
+      "file": "content/lessons/hc-11-f1eab4156fec6ab1dae7.md",
+      "assetsBase": "content/lesson-assets/hc-11/f1eab4156fec6ab1dae7/",
+      "demo": "content/lesson-assets/hc-11/f1eab4156fec6ab1dae7/demo/document.json"
+    },
+    {
+      "id": "hc-12",
+      "title": "HC 12 · 现代 CSS 特性与实际应用",
+      "level": "html-css-deep",
+      "order": 512,
+      "kind": "lesson",
+      "file": "content/lessons/hc-12-64c96d27a615c003d020.md",
+      "assetsBase": "content/lesson-assets/hc-12/64c96d27a615c003d020/",
+      "demo": "content/lesson-assets/hc-12/64c96d27a615c003d020/demo/document.json"
+    },
+    {
+      "id": "net-01",
+      "title": "Net 01 · TCP/IP 与网络分层模型",
+      "level": "network",
+      "order": 601,
+      "kind": "lesson",
+      "file": "content/lessons/net-01-837cec7a4baf0f7fc2e8.md",
+      "assetsBase": "content/lesson-assets/net-01/837cec7a4baf0f7fc2e8/",
+      "demo": "content/lesson-assets/net-01/837cec7a4baf0f7fc2e8/demo/document.json"
+    },
+    {
+      "id": "net-02",
+      "title": "Net 02 · DNS 域名解析",
+      "level": "network",
+      "order": 602,
+      "kind": "lesson",
+      "file": "content/lessons/net-02-20f4eb148fea65f01c19.md",
+      "assetsBase": "content/lesson-assets/net-02/20f4eb148fea65f01c19/",
+      "demo": "content/lesson-assets/net-02/20f4eb148fea65f01c19/demo/document.json"
+    },
+    {
+      "id": "net-03",
+      "title": "Net 03 · TCP、UDP 与 QUIC",
+      "level": "network",
+      "order": 603,
+      "kind": "lesson",
+      "file": "content/lessons/net-03-07804c6f83e659a73c1d.md",
+      "assetsBase": "content/lesson-assets/net-03/07804c6f83e659a73c1d/",
+      "demo": "content/lesson-assets/net-03/07804c6f83e659a73c1d/demo/document.json"
+    },
+    {
+      "id": "net-04",
+      "title": "Net 04 · HTTP 协议详解",
+      "level": "network",
+      "order": 604,
+      "kind": "lesson",
+      "file": "content/lessons/net-04-3355e964349660f0ca8a.md",
+      "assetsBase": "content/lesson-assets/net-04/3355e964349660f0ca8a/",
+      "demo": "content/lesson-assets/net-04/3355e964349660f0ca8a/demo/document.json"
+    },
+    {
+      "id": "net-05",
+      "title": "Net 05 · HTTPS 与 TLS 加密机制",
+      "level": "network",
+      "order": 605,
+      "kind": "lesson",
+      "file": "content/lessons/net-05-d8619a5bf9bd1957a7b3.md",
+      "assetsBase": "content/lesson-assets/net-05/d8619a5bf9bd1957a7b3/",
+      "demo": "content/lesson-assets/net-05/d8619a5bf9bd1957a7b3/demo/document.json"
+    },
+    {
+      "id": "net-06",
+      "title": "Net 06 · HTTP/1.1、HTTP/2、HTTP/3",
+      "level": "network",
+      "order": 606,
+      "kind": "lesson",
+      "file": "content/lessons/net-06-394b7591cef8c53c7517.md",
+      "assetsBase": "content/lesson-assets/net-06/394b7591cef8c53c7517/",
+      "demo": "content/lesson-assets/net-06/394b7591cef8c53c7517/demo/document.json"
+    },
+    {
+      "id": "net-07",
+      "title": "Net 07 · HTTP 强缓存与协商缓存",
+      "level": "network",
+      "order": 607,
+      "kind": "lesson",
+      "file": "content/lessons/net-07-ad4e894101cc7a8a83be.md",
+      "assetsBase": "content/lesson-assets/net-07/ad4e894101cc7a8a83be/",
+      "demo": "content/lesson-assets/net-07/ad4e894101cc7a8a83be/demo/document.json"
+    },
+    {
+      "id": "net-08",
+      "title": "Net 08 · 同源策略与 CORS 跨域",
+      "level": "network",
+      "order": 608,
+      "kind": "lesson",
+      "file": "content/lessons/net-08-a00626fb4de2eee9ffd6.md",
+      "assetsBase": "content/lesson-assets/net-08/a00626fb4de2eee9ffd6/",
+      "demo": "content/lesson-assets/net-08/a00626fb4de2eee9ffd6/demo/document.json"
+    },
+    {
+      "id": "net-09",
+      "title": "Net 09 · Cookie、Session、Token 与 JWT",
+      "level": "network",
+      "order": 609,
+      "kind": "lesson",
+      "file": "content/lessons/net-09-58ca1cfcd4bfdebeaf5a.md",
+      "assetsBase": "content/lesson-assets/net-09/58ca1cfcd4bfdebeaf5a/",
+      "demo": "content/lesson-assets/net-09/58ca1cfcd4bfdebeaf5a/demo/document.json"
+    },
+    {
+      "id": "net-10",
+      "title": "Net 10 · Fetch、XHR 与请求封装",
+      "level": "network",
+      "order": 610,
+      "kind": "lesson",
+      "file": "content/lessons/net-10-872173673a180b44c71b.md",
+      "assetsBase": "content/lesson-assets/net-10/872173673a180b44c71b/",
+      "demo": "content/lesson-assets/net-10/872173673a180b44c71b/demo/document.json"
+    },
+    {
+      "id": "net-11",
+      "title": "Net 11 · WebSocket、SSE 与轮询",
+      "level": "network",
+      "order": 611,
+      "kind": "lesson",
+      "file": "content/lessons/net-11-65c5f036f07e26c8e556.md",
+      "assetsBase": "content/lesson-assets/net-11/65c5f036f07e26c8e556/",
+      "demo": "content/lesson-assets/net-11/65c5f036f07e26c8e556/demo/document.json"
+    },
+    {
+      "id": "net-12",
+      "title": "Net 12 · CDN、反向代理与网关",
+      "level": "network",
+      "order": 612,
+      "kind": "lesson",
+      "file": "content/lessons/net-12-9a176b4652a394ec9cfe.md",
+      "assetsBase": "content/lesson-assets/net-12/9a176b4652a394ec9cfe/",
+      "demo": "content/lesson-assets/net-12/9a176b4652a394ec9cfe/demo/document.json"
+    },
+    {
+      "id": "net-13",
+      "title": "Net 13 · RESTful API 与 GraphQL",
+      "level": "network",
+      "order": 613,
+      "kind": "lesson",
+      "file": "content/lessons/net-13-7ba7071890edbefdf8f7.md",
+      "assetsBase": "content/lesson-assets/net-13/7ba7071890edbefdf8f7/",
+      "demo": "content/lesson-assets/net-13/7ba7071890edbefdf8f7/demo/document.json"
+    },
+    {
+      "id": "net-14",
+      "title": "Net 14 · 请求并发控制、取消、重试与去重",
+      "level": "network",
+      "order": 614,
+      "kind": "lesson",
+      "file": "content/lessons/net-14-78765ada03928fc5d468.md",
+      "assetsBase": "content/lesson-assets/net-14/78765ada03928fc5d468/",
+      "demo": "content/lesson-assets/net-14/78765ada03928fc5d468/demo/document.json"
+    },
+    {
+      "id": "fw-01",
+      "title": "Fw 01 · 前端框架的发展与设计思想",
+      "level": "framework",
+      "order": 701,
+      "kind": "lesson",
+      "file": "content/lessons/fw-01-df6d8a1c272cef4f42b3.md",
+      "assetsBase": "content/lesson-assets/fw-01/df6d8a1c272cef4f42b3/",
+      "demo": "content/lesson-assets/fw-01/df6d8a1c272cef4f42b3/demo/document.json"
+    },
+    {
+      "id": "fw-02",
+      "title": "Fw 02 · 声明式编程与命令式编程",
+      "level": "framework",
+      "order": 702,
+      "kind": "lesson",
+      "file": "content/lessons/fw-02-9e2b327d1fb9d96b913a.md",
+      "assetsBase": "content/lesson-assets/fw-02/9e2b327d1fb9d96b913a/",
+      "demo": "content/lesson-assets/fw-02/9e2b327d1fb9d96b913a/demo/document.json"
+    },
+    {
+      "id": "fw-03",
+      "title": "Fw 03 · 响应式系统原理",
+      "level": "framework",
+      "order": 703,
+      "kind": "lesson",
+      "file": "content/lessons/fw-03-c0072e30800ba4a63382.md",
+      "assetsBase": "content/lesson-assets/fw-03/c0072e30800ba4a63382/",
+      "demo": "content/lesson-assets/fw-03/c0072e30800ba4a63382/demo/document.json"
+    },
+    {
+      "id": "fw-04",
+      "title": "Fw 04 · 虚拟 DOM 与 Diff 算法",
+      "level": "framework",
+      "order": 704,
+      "kind": "lesson",
+      "file": "content/lessons/fw-04-f22185d4c4f4697e5715.md",
+      "assetsBase": "content/lesson-assets/fw-04/f22185d4c4f4697e5715/",
+      "demo": "content/lesson-assets/fw-04/f22185d4c4f4697e5715/demo/document.json"
+    },
+    {
+      "id": "fw-05",
+      "title": "Fw 05 · Vue 响应式系统深入",
+      "level": "framework",
+      "order": 705,
+      "kind": "lesson",
+      "file": "content/lessons/fw-05-9b23ee48b111b1ad7f2a.md",
+      "assetsBase": "content/lesson-assets/fw-05/9b23ee48b111b1ad7f2a/",
+      "demo": "content/lesson-assets/fw-05/9b23ee48b111b1ad7f2a/demo/document.json"
+    },
+    {
+      "id": "fw-06",
+      "title": "Fw 06 · Vue 模板编译与运行时",
+      "level": "framework",
+      "order": 706,
+      "kind": "lesson",
+      "file": "content/lessons/fw-06-18ae53a398fa118a0798.md",
+      "assetsBase": "content/lesson-assets/fw-06/18ae53a398fa118a0798/",
+      "demo": "content/lesson-assets/fw-06/18ae53a398fa118a0798/demo/document.json"
+    },
+    {
+      "id": "fw-07",
+      "title": "Fw 07 · Vue 组件更新机制",
+      "level": "framework",
+      "order": 707,
+      "kind": "lesson",
+      "file": "content/lessons/fw-07-4febe4977c79ab870f69.md",
+      "assetsBase": "content/lesson-assets/fw-07/4febe4977c79ab870f69/",
+      "demo": "content/lesson-assets/fw-07/4febe4977c79ab870f69/demo/document.json"
+    },
+    {
+      "id": "fw-08",
+      "title": "Fw 08 · React Fiber 架构",
+      "level": "framework",
+      "order": 708,
+      "kind": "lesson",
+      "file": "content/lessons/fw-08-8f729d16c9bfc10cf515.md",
+      "assetsBase": "content/lesson-assets/fw-08/8f729d16c9bfc10cf515/",
+      "demo": "content/lesson-assets/fw-08/8f729d16c9bfc10cf515/demo/document.json"
+    },
+    {
+      "id": "fw-09",
+      "title": "Fw 09 · React Hooks 底层原理",
+      "level": "framework",
+      "order": 709,
+      "kind": "lesson",
+      "file": "content/lessons/fw-09-0a585d117e1944a923f1.md",
+      "assetsBase": "content/lesson-assets/fw-09/0a585d117e1944a923f1/",
+      "demo": "content/lesson-assets/fw-09/0a585d117e1944a923f1/demo/document.json"
+    },
+    {
+      "id": "fw-10",
+      "title": "Fw 10 · React 渲染与更新调度",
+      "level": "framework",
+      "order": 710,
+      "kind": "lesson",
+      "file": "content/lessons/fw-10-3d4f8c3eb91347b30690.md",
+      "assetsBase": "content/lesson-assets/fw-10/3d4f8c3eb91347b30690/",
+      "demo": "content/lesson-assets/fw-10/3d4f8c3eb91347b30690/demo/document.json"
+    },
+    {
+      "id": "fw-11",
+      "title": "Fw 11 · 前端路由实现原理",
+      "level": "framework",
+      "order": 711,
+      "kind": "lesson",
+      "file": "content/lessons/fw-11-f6d39b01ef218c7ed245.md",
+      "assetsBase": "content/lesson-assets/fw-11/f6d39b01ef218c7ed245/",
+      "demo": "content/lesson-assets/fw-11/f6d39b01ef218c7ed245/demo/document.json"
+    },
+    {
+      "id": "fw-12",
+      "title": "Fw 12 · 状态管理库的设计原理",
+      "level": "framework",
+      "order": 712,
+      "kind": "lesson",
+      "file": "content/lessons/fw-12-df1cdec21d17b4e6c1b4.md",
+      "assetsBase": "content/lesson-assets/fw-12/df1cdec21d17b4e6c1b4/",
+      "demo": "content/lesson-assets/fw-12/df1cdec21d17b4e6c1b4/demo/document.json"
+    },
+    {
+      "id": "fw-13",
+      "title": "Fw 13 · Signals 与不同响应式模型",
+      "level": "framework",
+      "order": 713,
+      "kind": "lesson",
+      "file": "content/lessons/fw-13-ce9db6233d257faf39bc.md",
+      "assetsBase": "content/lesson-assets/fw-13/ce9db6233d257faf39bc/",
+      "demo": "content/lesson-assets/fw-13/ce9db6233d257faf39bc/demo/document.json"
+    },
+    {
+      "id": "fw-14",
+      "title": "Fw 14 · 手写简易前端框架",
+      "level": "framework",
+      "order": 714,
+      "kind": "lesson",
+      "file": "content/lessons/fw-14-75dc1d4eb3c7123b0b6c.md",
+      "assetsBase": "content/lesson-assets/fw-14/75dc1d4eb3c7123b0b6c/",
+      "demo": "content/lesson-assets/fw-14/75dc1d4eb3c7123b0b6c/demo/document.json"
+    },
+    {
+      "id": "eng-01",
+      "title": "Eng 01 · 前端工程化究竟是什么",
+      "level": "engineering",
+      "order": 801,
+      "kind": "lesson",
+      "file": "content/lessons/eng-01-69806841d21186a11e6e.md",
+      "assetsBase": "content/lesson-assets/eng-01/69806841d21186a11e6e/",
+      "demo": "content/lesson-assets/eng-01/69806841d21186a11e6e/demo/document.json"
+    },
+    {
+      "id": "eng-02",
+      "title": "Eng 02 · npm、pnpm 与包管理机制",
+      "level": "engineering",
+      "order": 802,
+      "kind": "lesson",
+      "file": "content/lessons/eng-02-305730df3ad2b8da710c.md",
+      "assetsBase": "content/lesson-assets/eng-02/305730df3ad2b8da710c/",
+      "demo": "content/lesson-assets/eng-02/305730df3ad2b8da710c/demo/document.json"
+    },
+    {
+      "id": "eng-03",
+      "title": "Eng 03 · CommonJS 与 ESM 深入",
+      "level": "engineering",
+      "order": 803,
+      "kind": "lesson",
+      "file": "content/lessons/eng-03-c9a10f774edd33e65c53.md",
+      "assetsBase": "content/lesson-assets/eng-03/c9a10f774edd33e65c53/",
+      "demo": "content/lesson-assets/eng-03/c9a10f774edd33e65c53/demo/document.json"
+    },
+    {
+      "id": "eng-04",
+      "title": "Eng 04 · Babel 与 AST 抽象语法树",
+      "level": "engineering",
+      "order": 804,
+      "kind": "lesson",
+      "file": "content/lessons/eng-04-a417b5d0f6c9210ab0fb.md",
+      "assetsBase": "content/lesson-assets/eng-04/a417b5d0f6c9210ab0fb/",
+      "demo": "content/lesson-assets/eng-04/a417b5d0f6c9210ab0fb/demo/document.json"
+    },
+    {
+      "id": "eng-05",
+      "title": "Eng 05 · Webpack 构建原理",
+      "level": "engineering",
+      "order": 805,
+      "kind": "lesson",
+      "file": "content/lessons/eng-05-a48b27cd208c5b9b6640.md",
+      "assetsBase": "content/lesson-assets/eng-05/a48b27cd208c5b9b6640/",
+      "demo": "content/lesson-assets/eng-05/a48b27cd208c5b9b6640/demo/document.json"
+    },
+    {
+      "id": "eng-06",
+      "title": "Eng 06 · Vite 构建原理",
+      "level": "engineering",
+      "order": 806,
+      "kind": "lesson",
+      "file": "content/lessons/eng-06-fa3e285e74a7a2431d96.md",
+      "assetsBase": "content/lesson-assets/eng-06/fa3e285e74a7a2431d96/",
+      "demo": "content/lesson-assets/eng-06/fa3e285e74a7a2431d96/demo/document.json"
+    },
+    {
+      "id": "eng-07",
+      "title": "Eng 07 · Rollup、esbuild 与其他构建工具",
+      "level": "engineering",
+      "order": 807,
+      "kind": "lesson",
+      "file": "content/lessons/eng-07-a375b56781bfa9160caf.md",
+      "assetsBase": "content/lesson-assets/eng-07/a375b56781bfa9160caf/",
+      "demo": "content/lesson-assets/eng-07/a375b56781bfa9160caf/demo/document.json"
+    },
+    {
+      "id": "eng-08",
+      "title": "Eng 08 · Tree Shaking 与代码分割",
+      "level": "engineering",
+      "order": 808,
+      "kind": "lesson",
+      "file": "content/lessons/eng-08-1fc7843f98b2deaf887a.md",
+      "assetsBase": "content/lesson-assets/eng-08/1fc7843f98b2deaf887a/",
+      "demo": "content/lesson-assets/eng-08/1fc7843f98b2deaf887a/demo/document.json"
+    },
+    {
+      "id": "eng-09",
+      "title": "Eng 09 · HMR 热更新实现原理",
+      "level": "engineering",
+      "order": 809,
+      "kind": "lesson",
+      "file": "content/lessons/eng-09-38e803dea3458e15a786.md",
+      "assetsBase": "content/lesson-assets/eng-09/38e803dea3458e15a786/",
+      "demo": "content/lesson-assets/eng-09/38e803dea3458e15a786/demo/document.json"
+    },
+    {
+      "id": "eng-10",
+      "title": "Eng 10 · Source Map 原理",
+      "level": "engineering",
+      "order": 810,
+      "kind": "lesson",
+      "file": "content/lessons/eng-10-9553f06c5e18d5c99178.md",
+      "assetsBase": "content/lesson-assets/eng-10/9553f06c5e18d5c99178/",
+      "demo": "content/lesson-assets/eng-10/9553f06c5e18d5c99178/demo/document.json"
+    },
+    {
+      "id": "eng-11",
+      "title": "Eng 11 · ESLint、Prettier 与代码规范",
+      "level": "engineering",
+      "order": 811,
+      "kind": "lesson",
+      "file": "content/lessons/eng-11-16f9317c95609f327109.md",
+      "assetsBase": "content/lesson-assets/eng-11/16f9317c95609f327109/",
+      "demo": "content/lesson-assets/eng-11/16f9317c95609f327109/demo/document.json"
+    },
+    {
+      "id": "eng-12",
+      "title": "Eng 12 · Monorepo 项目管理",
+      "level": "engineering",
+      "order": 812,
+      "kind": "lesson",
+      "file": "content/lessons/eng-12-232399794e2c957cef6d.md",
+      "assetsBase": "content/lesson-assets/eng-12/232399794e2c957cef6d/",
+      "demo": "content/lesson-assets/eng-12/232399794e2c957cef6d/demo/document.json"
+    },
+    {
+      "id": "eng-13",
+      "title": "Eng 13 · 前端自动化测试",
+      "level": "engineering",
+      "order": 813,
+      "kind": "lesson",
+      "file": "content/lessons/eng-13-ec0ec1e180a8a6c64c65.md",
+      "assetsBase": "content/lesson-assets/eng-13/ec0ec1e180a8a6c64c65/",
+      "demo": "content/lesson-assets/eng-13/ec0ec1e180a8a6c64c65/demo/document.json"
+    },
+    {
+      "id": "eng-14",
+      "title": "Eng 14 · CI/CD 与自动化部署",
+      "level": "engineering",
+      "order": 814,
+      "kind": "lesson",
+      "file": "content/lessons/eng-14-54c33f5ff86b35124011.md",
+      "assetsBase": "content/lesson-assets/eng-14/54c33f5ff86b35124011/",
+      "demo": "content/lesson-assets/eng-14/54c33f5ff86b35124011/demo/document.json"
+    },
+    {
+      "id": "eng-15",
+      "title": "Eng 15 · 开发 CLI 与自定义构建插件",
+      "level": "engineering",
+      "order": 815,
+      "kind": "lesson",
+      "file": "content/lessons/eng-15-c2d1e7f25ed99429d53e.md",
+      "assetsBase": "content/lesson-assets/eng-15/c2d1e7f25ed99429d53e/",
+      "demo": "content/lesson-assets/eng-15/c2d1e7f25ed99429d53e/demo/document.json"
+    },
+    {
+      "id": "perf-01",
+      "title": "Perf 01 · Web 性能指标与 Core Web Vitals",
+      "level": "performance",
+      "order": 901,
+      "kind": "lesson",
+      "file": "content/lessons/perf-01-2b6b39e325e9ece82091.md",
+      "assetsBase": "content/lesson-assets/perf-01/2b6b39e325e9ece82091/",
+      "demo": "content/lesson-assets/perf-01/2b6b39e325e9ece82091/demo/document.json"
+    },
+    {
+      "id": "perf-02",
+      "title": "Perf 02 · 首屏加载优化",
+      "level": "performance",
+      "order": 902,
+      "kind": "lesson",
+      "file": "content/lessons/perf-02-0e91da993b85dbbba674.md",
+      "assetsBase": "content/lesson-assets/perf-02/0e91da993b85dbbba674/",
+      "demo": "content/lesson-assets/perf-02/0e91da993b85dbbba674/demo/document.json"
+    },
+    {
+      "id": "perf-03",
+      "title": "Perf 03 · JavaScript 执行性能优化",
+      "level": "performance",
+      "order": 903,
+      "kind": "lesson",
+      "file": "content/lessons/perf-03-b871c98463dc30eb7f87.md",
+      "assetsBase": "content/lesson-assets/perf-03/b871c98463dc30eb7f87/",
+      "demo": "content/lesson-assets/perf-03/b871c98463dc30eb7f87/demo/document.json"
+    },
+    {
+      "id": "perf-04",
+      "title": "Perf 04 · CSS 与渲染性能优化",
+      "level": "performance",
+      "order": 904,
+      "kind": "lesson",
+      "file": "content/lessons/perf-04-aa7ffb1f274895660411.md",
+      "assetsBase": "content/lesson-assets/perf-04/aa7ffb1f274895660411/",
+      "demo": "content/lesson-assets/perf-04/aa7ffb1f274895660411/demo/document.json"
+    },
+    {
+      "id": "perf-05",
+      "title": "Perf 05 · 图片、字体与静态资源优化",
+      "level": "performance",
+      "order": 905,
+      "kind": "lesson",
+      "file": "content/lessons/perf-05-3ca959a45aa73a3021ed.md",
+      "assetsBase": "content/lesson-assets/perf-05/3ca959a45aa73a3021ed/",
+      "demo": "content/lesson-assets/perf-05/3ca959a45aa73a3021ed/demo/document.json"
+    },
+    {
+      "id": "perf-06",
+      "title": "Perf 06 · 长列表与虚拟滚动",
+      "level": "performance",
+      "order": 906,
+      "kind": "lesson",
+      "file": "content/lessons/perf-06-7c2177ddb96453a14128.md",
+      "assetsBase": "content/lesson-assets/perf-06/7c2177ddb96453a14128/",
+      "demo": "content/lesson-assets/perf-06/7c2177ddb96453a14128/demo/document.json"
+    },
+    {
+      "id": "perf-07",
+      "title": "Perf 07 · 大数据量与复杂交互优化",
+      "level": "performance",
+      "order": 907,
+      "kind": "lesson",
+      "file": "content/lessons/perf-07-c907ac3fa4a3165e9711.md",
+      "assetsBase": "content/lesson-assets/perf-07/c907ac3fa4a3165e9711/",
+      "demo": "content/lesson-assets/perf-07/c907ac3fa4a3165e9711/demo/document.json"
+    },
+    {
+      "id": "perf-08",
+      "title": "Perf 08 · Chrome DevTools 深度使用",
+      "level": "performance",
+      "order": 908,
+      "kind": "lesson",
+      "file": "content/lessons/perf-08-554aa8f54bb2b0deef75.md",
+      "assetsBase": "content/lesson-assets/perf-08/554aa8f54bb2b0deef75/",
+      "demo": "content/lesson-assets/perf-08/554aa8f54bb2b0deef75/demo/document.json"
+    },
+    {
+      "id": "perf-09",
+      "title": "Perf 09 · 前端内存分析",
+      "level": "performance",
+      "order": 909,
+      "kind": "lesson",
+      "file": "content/lessons/perf-09-c048d77f7e9692ba2d52.md",
+      "assetsBase": "content/lesson-assets/perf-09/c048d77f7e9692ba2d52/",
+      "demo": "content/lesson-assets/perf-09/c048d77f7e9692ba2d52/demo/document.json"
+    },
+    {
+      "id": "perf-10",
+      "title": "Perf 10 · SEO 技术体系",
+      "level": "performance",
+      "order": 910,
+      "kind": "lesson",
+      "file": "content/lessons/perf-10-c6cc9c5139d108d6eed5.md",
+      "assetsBase": "content/lesson-assets/perf-10/c6cc9c5139d108d6eed5/",
+      "demo": "content/lesson-assets/perf-10/c6cc9c5139d108d6eed5/demo/document.json"
+    },
+    {
+      "id": "perf-11",
+      "title": "Perf 11 · ADA 与 Web 无障碍",
+      "level": "performance",
+      "order": 911,
+      "kind": "lesson",
+      "file": "content/lessons/perf-11-97cbf8611dc539e281cb.md",
+      "assetsBase": "content/lesson-assets/perf-11/97cbf8611dc539e281cb/",
+      "demo": "content/lesson-assets/perf-11/97cbf8611dc539e281cb/demo/document.json"
+    },
+    {
+      "id": "perf-12",
+      "title": "Perf 12 · 前端错误监控与可观测性",
+      "level": "performance",
+      "order": 912,
+      "kind": "lesson",
+      "file": "content/lessons/perf-12-090422f12f1e9d198034.md",
+      "assetsBase": "content/lesson-assets/perf-12/090422f12f1e9d198034/",
+      "demo": "content/lesson-assets/perf-12/090422f12f1e9d198034/demo/document.json"
+    },
+    {
+      "id": "sec-01",
+      "title": "Sec 01 · Web 安全基础与常见风险",
+      "level": "security",
+      "order": 1001,
+      "kind": "lesson",
+      "file": "content/lessons/sec-01-7039dd6fd64c59f10535.md",
+      "assetsBase": "content/lesson-assets/sec-01/7039dd6fd64c59f10535/",
+      "demo": "content/lesson-assets/sec-01/7039dd6fd64c59f10535/demo/document.json"
+    },
+    {
+      "id": "sec-02",
+      "title": "Sec 02 · XSS 攻击与防御",
+      "level": "security",
+      "order": 1002,
+      "kind": "lesson",
+      "file": "content/lessons/sec-02-5daac9b4e7c00c42f9d8.md",
+      "assetsBase": "content/lesson-assets/sec-02/5daac9b4e7c00c42f9d8/",
+      "demo": "content/lesson-assets/sec-02/5daac9b4e7c00c42f9d8/demo/document.json"
+    },
+    {
+      "id": "sec-03",
+      "title": "Sec 03 · CSRF 攻击与防御",
+      "level": "security",
+      "order": 1003,
+      "kind": "lesson",
+      "file": "content/lessons/sec-03-12f86412b5a26923caf4.md",
+      "assetsBase": "content/lesson-assets/sec-03/12f86412b5a26923caf4/",
+      "demo": "content/lesson-assets/sec-03/12f86412b5a26923caf4/demo/document.json"
+    },
+    {
+      "id": "sec-04",
+      "title": "Sec 04 · CSP 内容安全策略",
+      "level": "security",
+      "order": 1004,
+      "kind": "lesson",
+      "file": "content/lessons/sec-04-b71504cf533e605c6ca4.md",
+      "assetsBase": "content/lesson-assets/sec-04/b71504cf533e605c6ca4/",
+      "demo": "content/lesson-assets/sec-04/b71504cf533e605c6ca4/demo/document.json"
+    },
+    {
+      "id": "sec-05",
+      "title": "Sec 05 · 点击劫持与页面嵌入安全",
+      "level": "security",
+      "order": 1005,
+      "kind": "lesson",
+      "file": "content/lessons/sec-05-d7efa70a3fc4b8bbdb80.md",
+      "assetsBase": "content/lesson-assets/sec-05/d7efa70a3fc4b8bbdb80/",
+      "demo": "content/lesson-assets/sec-05/d7efa70a3fc4b8bbdb80/demo/document.json"
+    },
+    {
+      "id": "sec-06",
+      "title": "Sec 06 · 身份认证与权限管理",
+      "level": "security",
+      "order": 1006,
+      "kind": "lesson",
+      "file": "content/lessons/sec-06-a639f38ad9debc29eecc.md",
+      "assetsBase": "content/lesson-assets/sec-06/a639f38ad9debc29eecc/",
+      "demo": "content/lesson-assets/sec-06/a639f38ad9debc29eecc/demo/document.json"
+    },
+    {
+      "id": "sec-07",
+      "title": "Sec 07 · 前端敏感数据保护",
+      "level": "security",
+      "order": 1007,
+      "kind": "lesson",
+      "file": "content/lessons/sec-07-ac1e2f84103efe68d7c9.md",
+      "assetsBase": "content/lesson-assets/sec-07/ac1e2f84103efe68d7c9/",
+      "demo": "content/lesson-assets/sec-07/ac1e2f84103efe68d7c9/demo/document.json"
+    },
+    {
+      "id": "sec-08",
+      "title": "Sec 08 · 第三方依赖与供应链安全",
+      "level": "security",
+      "order": 1008,
+      "kind": "lesson",
+      "file": "content/lessons/sec-08-716373ed006052b85776.md",
+      "assetsBase": "content/lesson-assets/sec-08/716373ed006052b85776/",
+      "demo": "content/lesson-assets/sec-08/716373ed006052b85776/demo/document.json"
+    },
+    {
+      "id": "sec-09",
+      "title": "Sec 09 · 文件上传与接口安全",
+      "level": "security",
+      "order": 1009,
+      "kind": "lesson",
+      "file": "content/lessons/sec-09-eaa38977b60b69b56d16.md",
+      "assetsBase": "content/lesson-assets/sec-09/eaa38977b60b69b56d16/",
+      "demo": "content/lesson-assets/sec-09/eaa38977b60b69b56d16/demo/document.json"
+    },
+    {
+      "id": "sec-10",
+      "title": "Sec 10 · 电商网站安全实践",
+      "level": "security",
+      "order": 1010,
+      "kind": "lesson",
+      "file": "content/lessons/sec-10-16ad352ecc729f44b5ed.md",
+      "assetsBase": "content/lesson-assets/sec-10/16ad352ecc729f44b5ed/",
+      "demo": "content/lesson-assets/sec-10/16ad352ecc729f44b5ed/demo/document.json"
+    },
+    {
+      "id": "arch-01",
+      "title": "Arch 01 · 什么是前端架构",
+      "level": "architecture",
+      "order": 1101,
+      "kind": "lesson",
+      "file": "content/lessons/arch-01-2e7b66a28c3dc16d0f37.md",
+      "assetsBase": "content/lesson-assets/arch-01/2e7b66a28c3dc16d0f37/",
+      "demo": "content/lesson-assets/arch-01/2e7b66a28c3dc16d0f37/demo/document.json"
+    },
+    {
+      "id": "arch-02",
+      "title": "Arch 02 · 项目目录结构与模块划分",
+      "level": "architecture",
+      "order": 1102,
+      "kind": "lesson",
+      "file": "content/lessons/arch-02-3eb498c5324841257023.md",
+      "assetsBase": "content/lesson-assets/arch-02/3eb498c5324841257023/",
+      "demo": "content/lesson-assets/arch-02/3eb498c5324841257023/demo/document.json"
+    },
+    {
+      "id": "arch-03",
+      "title": "Arch 03 · 高内聚、低耦合与模块边界",
+      "level": "architecture",
+      "order": 1103,
+      "kind": "lesson",
+      "file": "content/lessons/arch-03-d25244883f9874a53336.md",
+      "assetsBase": "content/lesson-assets/arch-03/d25244883f9874a53336/",
+      "demo": "content/lesson-assets/arch-03/d25244883f9874a53336/demo/document.json"
+    },
+    {
+      "id": "arch-04",
+      "title": "Arch 04 · 组件设计原则",
+      "level": "architecture",
+      "order": 1104,
+      "kind": "lesson",
+      "file": "content/lessons/arch-04-323a3bb6877651d676f1.md",
+      "assetsBase": "content/lesson-assets/arch-04/323a3bb6877651d676f1/",
+      "demo": "content/lesson-assets/arch-04/323a3bb6877651d676f1/demo/document.json"
+    },
+    {
+      "id": "arch-05",
+      "title": "Arch 05 · 业务组件、基础组件与组件库",
+      "level": "architecture",
+      "order": 1105,
+      "kind": "lesson",
+      "file": "content/lessons/arch-05-7279f893f447289cef92.md",
+      "assetsBase": "content/lesson-assets/arch-05/7279f893f447289cef92/",
+      "demo": "content/lesson-assets/arch-05/7279f893f447289cef92/demo/document.json"
+    },
+    {
+      "id": "arch-06",
+      "title": "Arch 06 · 业务逻辑抽象与 Hooks 设计",
+      "level": "architecture",
+      "order": 1106,
+      "kind": "lesson",
+      "file": "content/lessons/arch-06-accc1b579ca4666e1b81.md",
+      "assetsBase": "content/lesson-assets/arch-06/accc1b579ca4666e1b81/",
+      "demo": "content/lesson-assets/arch-06/accc1b579ca4666e1b81/demo/document.json"
+    },
+    {
+      "id": "arch-07",
+      "title": "Arch 07 · 状态管理架构",
+      "level": "architecture",
+      "order": 1107,
+      "kind": "lesson",
+      "file": "content/lessons/arch-07-6184f30b07a4415bd9b9.md",
+      "assetsBase": "content/lesson-assets/arch-07/6184f30b07a4415bd9b9/",
+      "demo": "content/lesson-assets/arch-07/6184f30b07a4415bd9b9/demo/document.json"
+    },
+    {
+      "id": "arch-08",
+      "title": "Arch 08 · API 请求层与数据层设计",
+      "level": "architecture",
+      "order": 1108,
+      "kind": "lesson",
+      "file": "content/lessons/arch-08-778d6224bba293531aab.md",
+      "assetsBase": "content/lesson-assets/arch-08/778d6224bba293531aab/",
+      "demo": "content/lesson-assets/arch-08/778d6224bba293531aab/demo/document.json"
+    },
+    {
+      "id": "arch-09",
+      "title": "Arch 09 · 前端权限系统设计",
+      "level": "architecture",
+      "order": 1109,
+      "kind": "lesson",
+      "file": "content/lessons/arch-09-45d292212260a6d1a311.md",
+      "assetsBase": "content/lesson-assets/arch-09/45d292212260a6d1a311/",
+      "demo": "content/lesson-assets/arch-09/45d292212260a6d1a311/demo/document.json"
+    },
+    {
+      "id": "arch-10",
+      "title": "Arch 10 · 表单系统设计",
+      "level": "architecture",
+      "order": 1110,
+      "kind": "lesson",
+      "file": "content/lessons/arch-10-69dee8fc1e9da12ccc21.md",
+      "assetsBase": "content/lesson-assets/arch-10/69dee8fc1e9da12ccc21/",
+      "demo": "content/lesson-assets/arch-10/69dee8fc1e9da12ccc21/demo/document.json"
+    },
+    {
+      "id": "arch-11",
+      "title": "Arch 11 · 国际化、多语言与多货币",
+      "level": "architecture",
+      "order": 1111,
+      "kind": "lesson",
+      "file": "content/lessons/arch-11-ef8c11c979cbc01808f8.md",
+      "assetsBase": "content/lesson-assets/arch-11/ef8c11c979cbc01808f8/",
+      "demo": "content/lesson-assets/arch-11/ef8c11c979cbc01808f8/demo/document.json"
+    },
+    {
+      "id": "arch-12",
+      "title": "Arch 12 · Design System 与 Design Token",
+      "level": "architecture",
+      "order": 1112,
+      "kind": "lesson",
+      "file": "content/lessons/arch-12-54a53e6b9f162939c70d.md",
+      "assetsBase": "content/lesson-assets/arch-12/54a53e6b9f162939c70d/",
+      "demo": "content/lesson-assets/arch-12/54a53e6b9f162939c70d/demo/document.json"
+    },
+    {
+      "id": "arch-13",
+      "title": "Arch 13 · 微前端架构",
+      "level": "architecture",
+      "order": 1113,
+      "kind": "lesson",
+      "file": "content/lessons/arch-13-f5d5b9ea751301796c15.md",
+      "assetsBase": "content/lesson-assets/arch-13/f5d5b9ea751301796c15/",
+      "demo": "content/lesson-assets/arch-13/f5d5b9ea751301796c15/demo/document.json"
+    },
+    {
+      "id": "arch-14",
+      "title": "Arch 14 · 插件化与可扩展架构",
+      "level": "architecture",
+      "order": 1114,
+      "kind": "lesson",
+      "file": "content/lessons/arch-14-f1a813e79928c3a3bc7a.md",
+      "assetsBase": "content/lesson-assets/arch-14/f1a813e79928c3a3bc7a/",
+      "demo": "content/lesson-assets/arch-14/f1a813e79928c3a3bc7a/demo/document.json"
+    },
+    {
+      "id": "arch-15",
+      "title": "Arch 15 · 低代码与配置化页面",
+      "level": "architecture",
+      "order": 1115,
+      "kind": "lesson",
+      "file": "content/lessons/arch-15-232565d90e4c58930575.md",
+      "assetsBase": "content/lesson-assets/arch-15/232565d90e4c58930575/",
+      "demo": "content/lesson-assets/arch-15/232565d90e4c58930575/demo/document.json"
+    },
+    {
+      "id": "arch-16",
+      "title": "Arch 16 · 代码重构与技术债务",
+      "level": "architecture",
+      "order": 1116,
+      "kind": "lesson",
+      "file": "content/lessons/arch-16-d2aa463ffa2d1398e8a6.md",
+      "assetsBase": "content/lesson-assets/arch-16/d2aa463ffa2d1398e8a6/",
+      "demo": "content/lesson-assets/arch-16/d2aa463ffa2d1398e8a6/demo/document.json"
+    },
+    {
+      "id": "arch-17",
+      "title": "Arch 17 · 大型电商前端项目架构实战",
+      "level": "architecture",
+      "order": 1117,
+      "kind": "lesson",
+      "file": "content/lessons/arch-17-a649d417142a12e9b5c0.md",
+      "assetsBase": "content/lesson-assets/arch-17/a649d417142a12e9b5c0/",
+      "demo": "content/lesson-assets/arch-17/a649d417142a12e9b5c0/demo/document.json"
+    }
+  ]
 }

@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="查看青帆帆布托特包的款式、尺寸、材质和配送说明。">
+  <title>帆布托特包 · 青帆用品</title>
+</head>
+<body>
+  <a href="#main-content">跳到主要内容</a>
+
+  <header>
+    <p>青帆用品</p>
+    <nav aria-label="商品页导航">
+      <ul>
+        <li><a href="#specifications">商品规格</a></li>
+        <li><a href="#selection">选择款式</a></li>
+        <li><a href="#delivery">配送问答</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <h1>帆布托特包</h1>
+    <p>适合日常通勤。主袋可容纳 13 英寸笔记本，另有前侧贴袋。</p>
+
+    <figure>
+      <img src="images/tote-360.png"
+           srcset="images/tote-360.png 360w, images/tote-720.png 720w"
+           sizes="300px" width="300" height="225"
+           alt="米白色托特包，带两根肩带和一个正面的贴袋">
+      <figcaption>标准款正面示意</figcaption>
+    </figure>
+
+    <section>
+      <h2 id="specifications">商品规格</h2>
+      <dl>
+        <dt>材质</dt>
+        <dd>棉帆布</dd>
+        <dt>养护</dt>
+        <dd>用微湿的布轻擦，避免漂白。</dd>
+      </dl>
+      <table>
+        <caption>包身尺寸（厘米）</caption>
+        <thead>
+          <tr>
+            <th scope="col">款式</th>
+            <th scope="col">宽度</th>
+            <th scope="col">高度</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">标准款</th><td>34</td><td>38</td></tr>
+          <tr><th scope="row">加大款</th><td>40</td><td>42</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2 id="selection">选择款式</h2>
+      <p>确认后可以在浏览器地址栏看到所选款式和数量。</p>
+      <form action="#selection" method="get">
+        <fieldset>
+          <legend>款式与数量</legend>
+          <p>
+            <input id="standard" type="radio" name="size" value="standard" checked>
+            <label for="standard">标准款</label>
+            <input id="large" type="radio" name="size" value="large">
+            <label for="large">加大款</label>
+          </p>
+          <p>
+            <label for="quantity">数量（1 到 5）</label>
+            <input id="quantity" name="quantity" type="number"
+                   value="1" min="1" max="5" step="1" required>
+          </p>
+        </fieldset>
+        <button type="submit">确认选项</button>
+      </form>
+    </section>
+
+    <section>
+      <h2 id="delivery">配送问答</h2>
+      <details>
+        <summary>多久发货？</summary>
+        <p>通常在 2 个工作日内发货，以订单说明为准。</p>
+      </details>
+      <details>
+        <summary>怎样清洁帆布包？</summary>
+        <p>先清空包内物品，再用微湿的布轻擦污渍，最后在阴凉处晾干。</p>
+      </details>
+    </section>
+  </main>
+
+  <footer>
+    <p>青帆用品 · 教学商品页</p>
+    <p><a href="../../?lesson=html-12">返回 HTML 第 12 课</a></p>
+  </footer>
+</body>
+</html>
